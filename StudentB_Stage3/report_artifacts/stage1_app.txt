@@ -1,0 +1,4 @@
+P(1)  = 0
+P'(1) = 6
+Newton root near 1.2: 1
+Found roots (rc = 0, count = 3): -2 3 1 
